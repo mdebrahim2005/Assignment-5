@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Issues Tracker</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+     <style src="/style.css"></style>
+
+</head>
+<body>
+    <div class=" flex items-center justify-center bg-gray-50 w-6/12  mx-auto mt-3  shadow-lg">
+        <div class=" p-4">
+        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo" class="w-76 h-76 mb-4">
+        <h1 class="text-3xl font-bold mb-4">GitHub Issues Tracker</h1>
+        <p class="text-lg text-gray-600">Sign in to manage your issues</p>
+        <div class="flex items-center justify-center mt-6">
+            <fieldset class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4">
+
+
+  <label class="label text-black font-semibold text-lg"> Username</label>
+  <input id="username" value="admin" type="name" class="input" placeholder="Enter Username" />
+   <p class="fieldset-legend text-primary text-sm">Default: admin</p>
+
+  <label class="label text-black font-semibold text-lg">Password</label>
+  <input id="password" value="admin123" type="password" class="input" placeholder="Enter Password" />
+  <p class="fieldset-legend text-primary text-sm">Default: admin123</p>
+    
+
+
+  <button onclick="signIn()" id="signInButton" class="btn btn-primary mt-4   ">Sign In</button>
+</fieldset>
+
+
+    </div>
+    <div class="flex items-center gap-3 my-6 w-full">
+      <hr class="flex-1 border-gray-300">
+      <span class="">OR</span>
+      <hr class="flex-1 border-gray-300">
+    </div>
+    <div class="demo bg-base-200 border-base-300 rounded-box w-full border  flex flex-col items-center justify-center">
+      <h2 class="text-lg ">Demo Credentials:</h2>
+      <h3 class="text-lg "> <span class="font-semibold">Username:</span> admin</h3>
+      <h3 class="text-lg "> <span class="font-semibold">Password:</span> admin1234</h3>
+    </div>
+
+</div>
+  
+  
+
+
+
+<script src="/javascript.js"></script>
+    
+</body>
+</html>
